@@ -5,6 +5,18 @@
 - NUR ALIA AMELISA SYAZREEN BINTI MOHD SULEI  (1211103602)
 - ADRIANA IMAN BINTI NOOR AZRAI (1211103196)
 
+## Project Overview
+
+This project aims to predict rental prices for condominiums in Kuala Lumpur and Selangor using machine learning techniques. The model is trained on real estate data, including features such as location, size, number of rooms, and amenities.
+
+## How to Run
+* Open Project.ipynb in Jupyter Notebook or Google Colab.
+* Run the notebook cells step by step to load data, preprocess, train, and evaluate models.
+* Adjust hyperparameters or test different models as needed.
+
+## Dataset
+The dataset for this project, sourced from Kaggle, includes 19,991 historical property list in “Mudah.com” website. The dataset comprises 14 features, including property type, location, size, number of rooms, and facilities. There are quite number of Nan data in the dataset such as (completion_year: 9,185 missing) and  The data spans regions in Kuala Lumpur and Selangor, covering condominiums, apartments, Townhouse Condo,  Flat, and service residences.
+
 ## 1. Preprocessing (By Muhammad Daniyal Bin Mohd Razman)
 
  i . Load the the libraries and dataset from CSV file using pd.read_csv()
@@ -60,7 +72,7 @@ iv. Detecting Outliers
 -  Sorts the z_df in descending order based on the Z-scores of 'monthly_rent' and 'size'
 -  Extreme outliers are removedby applying threshold, such as 'monthly_rent' above 30,000 and 'size' more than 20,000
 
-## 2. Feature engineering
+## 2. Feature engineering (By Muhammad Ajwad bin Mohamad A'sim)
 
 i. Split Dataset
 - Train set (70%)
@@ -230,7 +242,7 @@ iii. PCA
 iv. One Hot Encoder
 - Data input in 'X_train', 'X_val', 'X_test' that have column with data type 'object' were replace by one-hot encoded versions of themselves in the new DataFrames 'X_train_encoded', 'X_val_encoded', 'X_test_encoded'.
 
-## 3. Model Selection and Training
+## 3. Model Selection and Training (By Nur Alia Amelisa Syazreen binti Mohd Sulei)
 
 i. Model Trainig
 - 5 regression models were trained on the encoded training data, Adaboost, Catboost, Random Forest, Gradient Boosting and XGBoost
@@ -279,7 +291,7 @@ ii. Hyperparameter Tuning
 - To reduce overfit, Cross validation were applied ( cv = 3 )
 - the performance results were measured using negative MSE
 
-## 4. Model Evaluation and Result
+## 4. Model Evaluation and Result (By Adriana Iman binti Noor Azrai)
 
 i. Model Initialization and Training
 - RandomForestRegressor are set with specific parameters, prepares it for training on  dataset.
