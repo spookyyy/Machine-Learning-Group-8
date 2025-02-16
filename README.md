@@ -8,8 +8,8 @@ This repository contains the submission for the project **"Property Rental Price
 ### **Project (Property Rental Price Prediction With Machine Learning)**
 - **MUHAMMAD DANIYAL BIN MOHD RAZMAN** - **1221304153** - Contribution: Data preprocessing
 - **MUHAMMAD AJWAD BIN MOHAMAD A'SIM** - **1211103128** - Contribution: Feature engineering
-- **NUR ALIA AMELISA SYAZREEN BINTI MOHD SULEI** - **1211103602** - Contribution: Model creation
-- **ADRIANA IMAN BINTI NOOR AZRAI** - **1211103196** - Contribution: Model evaluation
+- **NUR ALIA AMELISA SYAZREEN BINTI MOHD SULEI** - **1211103602** - Contribution: Model selection and training
+- **ADRIANA IMAN BINTI NOOR AZRAI** - **1211103196** - Contribution: Model evaluation and results
 
 ### **Lab Enhancements**
 - **NUR ALIA AMELISA SYAZREEN BINTI MOHD SULEI (1211103602)** - **1_LabEnhancements_K-Means**
