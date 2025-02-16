@@ -5,6 +5,16 @@
 - NUR ALIA AMELISA SYAZREEN BINTI MOHD SULEI  (1211103602)
 - ADRIANA IMAN BINTI NOOR AZRAI (1211103196)
 
+## Executive Summary
+This project aims to study and predict property rental prices in Kuala Lumpur using supervised machine learning techniques. The dataset, obtained from Kaggle and originally sourced from Mudah.my, consists of apartment rental listings with attributes such as location, completion year, monthly rent, property type, number of rooms, bathrooms, parking availability, furnishing type, facilities, and additional features.
+
+The data preprocessing phase involved handling missing values, encoding categorical variables, and standardizing numerical features to ensure consistency and accuracy Important rental trends were identified via exploratory data analysis (EDA), which highlighted how location, property size, and furnishing condition affect rental prices. To identify the most significant factors influencing rent changes, feature selection approaches such as Principal Component Analysis (PCA) and mutual information regression were used.
+
+Several machine learning regression techniques, such as Random Forest, Gradient Boosting, XGBoost, AdaBoost, and CatBoost, were used to build predictive models. These models were assessed using performance metrics like Mean Squared Error (MSE) and R-squared (R²). The results showed that CatBoost performed better than the other models, achieving the highest predictive accuracy with the best R² score and the lowest Mean Absolute Error (MAE). This emphasizes the significance of using machine learning for real estate pricing insights, enabling property owners, investors, and tenants to make well-informed rental decisions.
+
+The findings reveal that location, apartment size, and furnishing status are the key predictors of rental prices. Future modifications to the model could involve including external elements such as economic indicators, infrastructural changes, and public transportation accessibility to boost its prediction robustness. This study shows how machine learning may be used to improve rental market transparency and optimize pricing methods.
+
+
 ## Project Overview
 
 The main objective of this projects is to use supervised machine learning framework to create reliable model for predicting property rental prices. In order to achieve that, patterns were examined using traditional machine learning models (AdaBoost, XGBoost, GradientBoostingRegressor, CatBoost and Random Forest Regressor) through pipeline including, Preprocessing, Feature engineering, Model Selection and Training, and Model evaluation. The goal is to increase tenant trust in choosing property by aiding them with precise price prediction model.
@@ -72,7 +82,7 @@ iv. Detecting Outliers
 -  Sorts the z_df in descending order based on the Z-scores of 'monthly_rent' and 'size'
 -  Extreme outliers are removedby applying threshold, such as 'monthly_rent' above 30,000 and 'size' more than 20,000
 
-## 2. Feature engineering (By Muhammad Ajwad bin Mohamad A'sim)
+## 2. Feature engineering (By Muhammad Ajwad Bin Mohamad A'sim)
 
 i. Split Dataset
 - Train set (70%)
@@ -242,7 +252,7 @@ iii. PCA
 iv. One Hot Encoder
 - Data input in 'X_train', 'X_val', 'X_test' that have column with data type 'object' were replace by one-hot encoded versions of themselves in the new DataFrames 'X_train_encoded', 'X_val_encoded', 'X_test_encoded'.
 
-## 3. Model Selection and Training (By Nur Alia Amelisa Syazreen bin Mohd Sulei)
+## 3. Model Selection and Training (By Nur Alia Amelisa Syazreen Binti Mohd Sulei)
 
 i. Model Trainig
 - 5 regression models were trained on the encoded training data, Adaboost, Catboost, Random Forest, Gradient Boosting and XGBoost
