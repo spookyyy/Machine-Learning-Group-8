@@ -7,7 +7,7 @@
 
 ## Project Overview
 
-This project aims to predict rental prices for condominiums in Kuala Lumpur and Selangor using machine learning techniques. The model is trained on real estate data, including features such as location, size, number of rooms, and amenities.
+The main objective of this projects is to use supervised machine learning framework to create reliable model for predicting property rental prices. In order to achieve that, patterns were examined using traditional machine learning models (AdaBoost, XGBoost, GradientBoostingRegressor, CatBoost and Random Forest Regressor) through pipeline including, Preprocessing, Feature engineering, Model Selection and Training, and Model evaluation. The goal is to increase tenant trust in choosing property by aiding them with precise price prediction model.
 
 ## How to Run
 * Open Project.ipynb in Jupyter Notebook or Google Colab.
